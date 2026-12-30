@@ -1,0 +1,53 @@
+{
+  "0211": {
+    "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/segments/20261028201525-crop1711-lines123-v9/mesh/20261028201525-on-20250821151803-9.362um.tifxyz/",
+    "sha256": {
+      "meta.json": "226a79efac5de59e45f21eba9488d70d98ca58881c05a6e64a6f7a104468ac20",
+      "x.tif": "f0e5b5ddffa853112e730f43b02693cff69f7abbef12b16068786735fd774a6d",
+      "y.tif": "258708247c94bec01c4563e66e14f9689421e6ce1ee51f6d50c566267a188d4e",
+      "z.tif": "f8dc5b4c3a7e54bc27945d002bc3f7a617ee6be76ff960bde1653da2550b42ca"
+    },
+    "sizes": {
+      "meta.json": 285,
+      "x.tif": 103334,
+      "y.tif": 103334,
+      "z.tif": 103334
+    },
+    "original": "20250821151803",
+    "december": "20261223201402"
+  },
+  "1203": {
+    "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1203/segments/raw/auto_grown_20250923163217042/",
+    "sha256": {
+      "meta.json": "45d6ba207028f79346be242d1b6476224b63d64bd354ed39704dadde9352dc53",
+      "x.tif": "1e6ed2ee81aadd99310f13e1b17e8a46cd9f24cf48f12523ce95c9d06c0c63e2",
+      "y.tif": "3e3391650dc03ff62d886e38fd9ccb63a5510ae6c5a9a728026ba4228a3e8448",
+      "z.tif": "b2597b97c4d455db52acb3e9d8d905f02e2d5b6af7b04c0ca9bedc33b494dbb9"
+    },
+    "sizes": {
+      "meta.json": 1284,
+      "x.tif": 92634,
+      "y.tif": 92634,
+      "z.tif": 92634
+    },
+    "original": "20250820131727",
+    "december": "20261223201356"
+  },
+  "1447": {
+    "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/",
+    "sha256": {
+      "meta.json": "7354b092ed7add4459b95f64c1c79123226a5599fcf4fbeb73b0348b078f2a2a",
+      "x.tif": "7dd6ffcf44553294a85a80db319b22dfdd53d1dcaf8f2eba3501c999ef4f5c3c",
+      "y.tif": "063128a1e298009a7223677ce309fb5c5350baf2264e350a88aad653c1686358",
+      "z.tif": "be23d7c00a23cd47ca1b88a91b4283e34e875a75c31c0cd963a38b665470dc1d"
+    },
+    "sizes": {
+      "meta.json": 287,
+      "x.tif": 370198,
+      "y.tif": 370198,
+      "z.tif": 370198
+    },
+    "original": "20250521151220",
+    "december": "20261223155235"
+  }
+}
